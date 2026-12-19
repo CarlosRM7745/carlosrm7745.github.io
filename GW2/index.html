@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Gracida Workout - CrossFit y Centro de Acondicionamiento Físico Especializado. Programas para todas las edades y objetivos. ESTD. 2020.">
+    <title>Gracida Workout | Programas de CrossFit & Entrenamiento Funcional</title>
+
+    <!-- Favicon / Logo -->
+    <link rel="icon" type="image/png" href="./img/img-Logo.png">
+
+    <!-- Google Fonts: Oswald + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <a href="#inicio" class="brand" aria-label="Ir al inicio de Gracida Workout">
+                <img src="./img/img-LogoSF.png"
+                    alt="Logotipo Gracida Workout - Cross Fitness ESTD 2020"
+                    class="brand-logo logo-img"
+                    onerror="this.style.display='none';this.nextElementSibling.classList.add('is-visible');">
+                <span class="brand-fallback" aria-hidden="true">GW</span>
+                <span class="brand-text">GRACIDA <strong>WORKOUT</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú de navegación"
+                aria-controls="mainNav" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#programas" class="nav-link">Programas</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#horarios" class="nav-link">Horarios</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    <li class="nav-cta-item">
+                        <a href="#contacto" class="btn btn-primary nav-cta" data-quick="clase-muestra">
+                            Clase Muestra
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ==================== HERO ==================== -->
+        <section id="inicio" class="hero" aria-labelledby="heroTitle">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <p class="hero-eyebrow">ESTD. 2020 • NO ES SUERTE. ES TRABAJO.</p>
+
+                <h1 id="heroTitle">ENTRENA A TU NIVEL. <span>SUPERA TUS LÍMITES.</span></h1>
+
+                <p class="hero-subtitle">
+                    Entrenamiento especializado para cada etapa y objetivo físico. Encuentra tu disciplina,
+                    entrena con técnica segura y transforma tu rendimiento con una comunidad que suma.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#programas" class="btn btn-primary">
+                        Explorar Programas
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="#contacto" class="btn btn-outline">Agendar Valoración</a>
+                </div>
+
+                <!-- Quick-Jump Pills -->
+                <div class="hero-pills" aria-label="Accesos rápidos a categorías de entrenamiento">
+                    <a href="#programas" class="quick-pill" data-filter="alta">
+                        <i class="fas fa-fire" aria-hidden="true"></i> Fuerza y Alta Intensidad
+                    </a>
+                    <a href="#programas" class="quick-pill" data-filter="edades">
+                        <i class="fas fa-users" aria-hidden="true"></i> Todas las Edades
+                    </a>
+                    <a href="#programas" class="quick-pill" data-filter="salud">
+                        <i class="fas fa-heart-pulse" aria-hidden="true"></i> Salud, Embarazo y Readaptación
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROGRAMAS Y DISCIPLINAS ==================== -->
+        <section id="programas" class="section programas-section" aria-labelledby="programasTitle">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Catálogo de Disciplinas</span>
+                    <h2 id="programasTitle">Programas y Entrenamientos</h2>
+                    <p>
+                        Elige la disciplina que mejor se adapte a tu objetivo. Todos nuestros programas se imparten
+                        con supervisión técnica y se adaptan a tu nivel.
+                    </p>
+                </div>
+
+                <!-- Filtros por categoría -->
+                <div class="filter-bar" role="group" aria-label="Filtrar programas por categoría">
+                    <button type="button" class="filter-btn is-active" data-filter="todos">
+                        Todos <span class="count">(9)</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="alta">
+                        Fuerza y Alta Intensidad <span class="count">(4)</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="edades">
+                        Todas las Edades <span class="count">(2)</span>
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="salud">
+                        Salud, Embarazo y Readaptación <span class="count">(3)</span>
+                    </button>
+                </div>
+
+                <!-- Buscador rápido -->
+                <div class="search-bar">
+                    <div class="search-input-wrap">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="search" id="programSearch" class="search-input"
+                            placeholder="Buscar programa, beneficio o disciplina..."
+                            aria-label="Buscar programa de entrenamiento">
+                    </div>
+                </div>
+
+                <!-- Grid de programas -->
+                <div class="programas-grid" id="programGrid">
+
+                    <!-- 1. CrossFit -->
+                    <article class="programa-card" data-category="alta" data-program="CrossFit">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80"
+                                alt="Atleta realizando entrenamiento CrossFit de alta intensidad" loading="lazy">
+                            <span class="programa-badge">Fuerza y Alta Intensidad</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>CrossFit</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Alta</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Acondicionamiento total</span>
+                            </div>
+                            <p class="programa-desc">
+                                Entrenamiento funcional constantemente variado que combina fuerza, gimnasia y
+                                resistencia metabólica.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Mejora cardiovascular y fuerza general</li>
+                                <li>Movimientos funcionales aplicables a la vida diaria</li>
+                                <li>Comunidad y motivación constante</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir" data-program="CrossFit">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles" data-program="CrossFit">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Halterofilia -->
+                    <article class="programa-card" data-category="alta" data-program="Halterofilia">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1526401485004-46910ecc8e51?auto=format&fit=crop&w=800&q=80"
+                                alt="Atleta de halterofilia realizando levantamiento olímpico con barra" loading="lazy">
+                            <span class="programa-badge">Fuerza y Alta Intensidad</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>Halterofilia</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Alta</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Fuerza y Potencia</span>
+                            </div>
+                            <p class="programa-desc">
+                                Perfeccionamiento técnico de arranque (snatch) y envión (clean &amp; jerk) para
+                                desarrollar fuerza explosiva.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Técnica depurada de levantamiento olímpico</li>
+                                <li>Potencia y fuerza explosiva</li>
+                                <li>Movilidad y estabilidad articular</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir" data-program="Halterofilia">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles" data-program="Halterofilia">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. CrossFit Kids -->
+                    <article class="programa-card" data-category="edades" data-program="CrossFit Kids">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=80"
+                                alt="Niños realizando actividad física y entrenamiento motriz" loading="lazy">
+                            <span class="programa-badge">Todas las Edades</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>CrossFit Kids</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Adaptable</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Desarrollo Motriz</span>
+                            </div>
+                            <p class="programa-desc">
+                                Sesiones dinámicas y seguras enfocadas en coordinación, agilidad, trabajo en equipo
+                                y hábitos saludables para niños.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Coordinación motriz y agilidad</li>
+                                <li>Trabajo en equipo y disciplina</li>
+                                <li>Hábitos saludables desde la infancia</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir" data-program="CrossFit Kids">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles" data-program="CrossFit Kids">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. CrossFit 60y+ -->
+                    <article class="programa-card" data-category="edades" data-program="CrossFit 60y+">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80"
+                                alt="Adulto mayor entrenando movilidad y fuerza funcional" loading="lazy">
+                            <span class="programa-badge">Todas las Edades</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>CrossFit 60y+</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Adaptable</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Longevidad Activa</span>
+                            </div>
+                            <p class="programa-desc">
+                                Entrenamiento funcional adaptado para adultos mayores orientado a fuerza útil,
+                                equilibrio, movilidad articular e independencia.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Fuerza funcional para el día a día</li>
+                                <li>Equilibrio y prevención de caídas</li>
+                                <li>Movilidad articular y autonomía</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir" data-program="CrossFit 60y+">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles" data-program="CrossFit 60y+">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Entrenamiento Funcional -->
+                    <article class="programa-card" data-category="alta" data-program="Entrenamiento Funcional">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80"
+                                alt="Persona entrenando functional con kettlebells y movimientos funcionales" loading="lazy">
+                            <span class="programa-badge">Fuerza y Alta Intensidad</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>Entrenamiento Funcional</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Media / Alta</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Rendimiento Diario</span>
+                            </div>
+                            <p class="programa-desc">
+                                Rutinas multiarticulares que fortalecen el core y mejoran las capacidades físicas
+                                para la vida cotidiana y el deporte.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Core fuerte y estabilidad general</li>
+                                <li>Transferencia directa a la vida diaria</li>
+                                <li>Mejora de fuerza, movilidad y resistencia</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir"
+                                    data-program="Entrenamiento Funcional">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles"
+                                    data-program="Entrenamiento Funcional">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Readaptación Deportiva -->
+                    <article class="programa-card" data-category="salud" data-program="Readaptación Deportiva">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=800&q=80"
+                                alt="Terapeuta físico apoyando readaptación deportiva y movilidad" loading="lazy">
+                            <span class="programa-badge">Salud, Embarazo y Readaptación</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>Readaptación Deportiva</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Baja / Media</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Retorno Seguro</span>
+                            </div>
+                            <p class="programa-desc">
+                                Proceso progresivo y supervisado para recuperar fuerza, estabilidad y confianza
+                                tras una lesión antes de volver al deporte.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Recuperación progresiva y segura</li>
+                                <li>Fortalecimiento y estabilidad articular</li>
+                                <li>Retorno gradual al rendimiento deportivo</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir"
+                                    data-program="Readaptación Deportiva">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles"
+                                    data-program="Readaptación Deportiva">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 7. Entrenamiento para Mujeres Embarazadas -->
+                    <article class="programa-card" data-category="salud"
+                        data-program="Entrenamiento para Mujeres Embarazadas">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=800&q=80"
+                                alt="Mujer embarazada realizando ejercicios seguros de movilidad y acondicionamiento"
+                                loading="lazy">
+                            <span class="programa-badge">Salud, Embarazo y Readaptación</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>Entrenamiento para Mujeres Embarazadas</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Adaptable</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Etapa Prenatal / Postnatal</span>
+                            </div>
+                            <p class="programa-desc">
+                                Acondicionamiento físico seguro, control postural, fortalecimiento de piso pélvico
+                                y movilidad adaptada a cada trimestre.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Fortalecimiento del piso pélvico</li>
+                                <li>Control postural y movilidad segura</li>
+                                <li>Preparación física para el parto y postparto</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir"
+                                    data-program="Entrenamiento para Mujeres Embarazadas">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles"
+                                    data-program="Entrenamiento para Mujeres Embarazadas">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 8. Programación de Pre-competencia -->
+                    <article class="programa-card" data-category="alta"
+                        data-program="Programación de Pre-competencia">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=800&q=80"
+                                alt="Atleta entrenando con programación de precompetencia y alta intensidad" loading="lazy">
+                            <span class="programa-badge">Fuerza y Alta Intensidad</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>Programación de Pre-competencia</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Alta</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Planificación Específica</span>
+                            </div>
+                            <p class="programa-desc">
+                                Periodización avanzada de cargas, técnica y estrategia energética diseñada para
+                                atletas que se preparan para competir.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Periodización de cargas y descargas</li>
+                                <li>Estrategia energética y táctica de competencia</li>
+                                <li>Seguimiento individualizado del progreso</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir"
+                                    data-program="Programación de Pre-competencia">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles"
+                                    data-program="Programación de Pre-competencia">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 9. Ejercicios Terapéuticos -->
+                    <article class="programa-card" data-category="salud" data-program="Ejercicios Terapéuticos">
+                        <div class="programa-media">
+                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+                                alt="Persona realizando ejercicios terapéuticos de movilidad y estiramiento" loading="lazy">
+                            <span class="programa-badge">Salud, Embarazo y Readaptación</span>
+                        </div>
+                        <div class="programa-body">
+                            <h3>Ejercicios Terapéuticos</h3>
+                            <div class="programa-meta">
+                                <span><i class="fas fa-fire" aria-hidden="true"></i> Intensidad: Baja</span>
+                                <span><i class="fas fa-bullseye" aria-hidden="true"></i> Movilidad y Postura</span>
+                            </div>
+                            <p class="programa-desc">
+                                Rutinas correctivas enfocadas en aliviar molestias musculares, mejorar rangos de
+                                movimiento y prevenir lesiones.
+                            </p>
+                            <ul class="programa-benefits">
+                                <li>Alivio de molestias musculares</li>
+                                <li>Mejora de rangos de movimiento</li>
+                                <li>Prevención de lesiones y corrección postural</li>
+                            </ul>
+                            <div class="programa-actions">
+                                <button type="button" class="btn btn-primary btn-inscribir"
+                                    data-program="Ejercicios Terapéuticos">
+                                    Inscríbete
+                                </button>
+                                <button type="button" class="btn btn-outline btn-detalles"
+                                    data-program="Ejercicios Terapéuticos">
+                                    Ver detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Mensaje de "sin resultados" (oculto por defecto) -->
+                <p class="no-results" id="noResults" hidden>
+                    No encontramos programas que coincidan con tu búsqueda.
+                    Prueba con otra palabra o limpia los filtros.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== NOSOTROS: HISTORIA, PILARES E IDENTIDAD ==================== -->
+        <section id="nosotros" class="section nosotros-section" aria-labelledby="nosotrosTitle">
+            <div class="container">
+
+                <!-- Bloque Superior: Historia + 4 Pilares -->
+                <div class="historia-grid">
+                    <div class="historia-media">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80"
+                            alt="Atletas entrenando en un box de CrossFit con equipo funcional" loading="lazy">
+                    </div>
+
+                    <div class="historia-copy">
+                        <span class="section-kicker">Nuestra Historia</span>
+                        <h2 id="nosotrosTitle">Más que un box, una comunidad que suma</h2>
+                        <p>
+                            <strong>Gracida Workout</strong> nació en <strong>2020</strong> con una idea clara:
+                            entrenar no es solo levantar peso, es construir disciplina, técnica segura y una
+                            comunidad que impulse a cada persona a superarse.
+                        </p>
+                        <p>
+                            Desde nuestros inicios hemos trabajado con un enfoque de <strong>entrenamiento funcional
+                                constantemente variado</strong>, cuidando la ejecución de cada movimiento y adaptando
+                            los estímulos a las necesidades de cada atleta. Aquí conviven principiantes, atletas
+                            competitivos, niños, adultos mayores y personas en proceso de readaptación.
+                        </p>
+                        <blockquote class="historia-quote">
+                            “No es suerte. Es trabajo.”
+                        </blockquote>
+                    </div>
+                </div>
+
+                <!-- 4 Pilares -->
+                <div class="pillars-grid" aria-label="Pilares de Gracida Workout">
+                    <article class="pillar-card">
+                        <i class="fas fa-dumbbell" aria-hidden="true"></i>
+                        <h3>Entrenamiento Funcional</h3>
+                        <p>Movimientos constantes y variados para mejorar tu rendimiento real.</p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <i class="fas fa-fire-flame-curved" aria-hidden="true"></i>
+                        <h3>Fuerza y Resistencia</h3>
+                        <p>Mejora tu rendimiento cada día con trabajo progresivo y seguro.</p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <i class="fas fa-users" aria-hidden="true"></i>
+                        <h3>Comunidad que Motiva</h3>
+                        <p>Entrena, apoya y supera tus límites junto a personas que suman.</p>
+                    </article>
+
+                    <article class="pillar-card">
+                        <i class="fas fa-chart-line" aria-hidden="true"></i>
+                        <h3>Resultados que se Notan</h3>
+                        <p>Disciplina hoy, cambios mañana. El progreso se construye día a día.</p>
+                    </article>
+                </div>
+
+                <!-- Bloque Inferior: Misión, Visión y Valores -->
+                <div class="section-header identidad-header">
+                    <span class="section-kicker">Nuestra Esencia</span>
+                    <h2>Misión, Visión y Valores</h2>
+                    <p>Lo que nos mueve dentro y fuera del box.</p>
+                </div>
+
+                <div class="identidad-grid">
+                    <article class="identidad-card">
+                        <i class="fas fa-bullseye" aria-hidden="true"></i>
+                        <h3>Misión</h3>
+                        <p>
+                            Transformar la salud y el rendimiento físico de cada persona mediante
+                            entrenamientos funcionales seguros, personalizados y basados en la
+                            disciplina diaria.
+                        </p>
+                    </article>
+
+                    <article class="identidad-card">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                        <h3>Visión</h3>
+                        <p>
+                            Consolidarnos como el centro de entrenamiento referente por nuestra
+                            excelencia técnica, inclusión para todas las edades y la fuerza de
+                            nuestra comunidad.
+                        </p>
+                    </article>
+
+                    <article class="identidad-card">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <h3>Valores</h3>
+                        <p>
+                            Fuerza, Disciplina, Comunidad, Resistencia, Seguridad e Inclusión.
+                            Principios que guían cada entrenamiento y cada decisión.
+                        </p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== HORARIOS Y UBICACIÓN ==================== -->
+        <section id="horarios" class="section horarios-section" aria-labelledby="horariosTitle">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Entrena con Nosotros</span>
+                    <h2 id="horariosTitle">Horarios y Ubicación</h2>
+                    <p>Contamos con turnos matutino y vespertino para que encuentres el mejor momento para entrenar.</p>
+                </div>
+
+                <div class="horarios-grid">
+
+                    <!-- Horarios -->
+                    <article class="horario-card">
+                        <div class="card-icon">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                        </div>
+                        <h3>Horarios Oficiales de Entrenamiento</h3>
+
+                        <div class="turno">
+                            <h4><i class="fas fa-sun" aria-hidden="true"></i> Turno Matutino</h4>
+                            <ul class="horas-list">
+                                <li>06:00 am</li>
+                                <li>07:00 am</li>
+                                <li>08:00 am</li>
+                                <li>09:00 am</li>
+                                <li>10:00 am</li>
+                            </ul>
+                        </div>
+
+                        <div class="turno">
+                            <h4><i class="fas fa-moon" aria-hidden="true"></i> Turno Vespertino</h4>
+                            <ul class="horas-list">
+                                <li>04:00 pm</li>
+                                <li>05:00 pm</li>
+                                <li>06:00 pm</li>
+                                <li>07:00 pm</li>
+                                <li>08:00 pm</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Ubicación -->
+                    <article class="ubicacion-card">
+                        <div class="card-icon">
+                            <i class="fas fa-location-dot" aria-hidden="true"></i>
+                        </div>
+                        <h3>Ubicación</h3>
+                        <p class="direccion">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            Av. Castillo Velasco S/N
+                        </p>
+
+                        <div class="mapa">
+                            <iframe
+                                src="https://www.google.com/maps?q=Av.%20Castillo%20Velasco%20S%2FN&output=embed"
+                                title="Mapa de ubicación de Gracida Workout en Av. Castillo Velasco S/N"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACTO E INSCRIPCIÓN ==================== -->
+        <section id="contacto" class="section contacto-section" aria-labelledby="contactoTitle">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Da el Primer Paso</span>
+                    <h2 id="contactoTitle">Contacto e Inscripción</h2>
+                    <p>Ven. Entrena. Supérate. Estamos listos para recibirte.</p>
+                </div>
+
+                <div class="contacto-grid">
+
+                    <!-- Columna A: Datos directos -->
+                    <article class="contacto-info-card">
+                        <h3>Datos de Contacto</h3>
+
+                        <ul class="contacto-lista">
+                            <li>
+                                <i class="fas fa-phone" aria-hidden="true"></i>
+                                <div>
+                                    <span>Teléfono / WhatsApp</span>
+                                    <a href="tel:+529515778761">951 577 8761</a>
+                                    <a href="tel:+529512376268">951 237 6268</a>
+                                </div>
+                            </li>
+
+                            <li>
+                                <i class="fas fa-location-dot" aria-hidden="true"></i>
+                                <div>
+                                    <span>Dirección</span>
+                                    <p>Av. Castillo Velasco S/N</p>
+                                </div>
+                            </li>
+
+                            <li>
+                                <i class="fas fa-bolt" aria-hidden="true"></i>
+                                <div>
+                                    <span>Nuestro Lema</span>
+                                    <p class="lema">“Ven. Entrena. Supérate.”</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Columna B: Formulario -->
+                    <article class="contacto-form-card">
+                        <!-- IMPORTANTE: Reemplaza tu-correo@ejemplo.com por tu correo real de FormSubmit -->
+                        <form class="contact-form" id="contactForm"
+                            action="https://formsubmit.co/gracidaworkout@gmail.com "
+                            method="POST">
+
+                            <div class="form-group">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="_replyto" placeholder="tucorreo@ejemplo.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefono">Teléfono / WhatsApp</label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="951 000 0000" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="programaSelect">Programa de interés</label>
+                                <select id="programaSelect" name="programa" required>
+                                    <option value="" disabled selected>Selecciona una disciplina</option>
+                                    <option value="CrossFit">CrossFit</option>
+                                    <option value="Halterofilia">Halterofilia</option>
+                                    <option value="CrossFit Kids">CrossFit Kids</option>
+                                    <option value="CrossFit 60y+">CrossFit 60y+</option>
+                                    <option value="Entrenamiento Funcional">Entrenamiento Funcional</option>
+                                    <option value="Readaptación Deportiva">Readaptación Deportiva</option>
+                                    <option value="Entrenamiento para Mujeres Embarazadas">Entrenamiento para Mujeres Embarazadas</option>
+                                    <option value="Programación de Pre-competencia">Programación de Pre-competencia</option>
+                                    <option value="Ejercicios Terapéuticos">Ejercicios Terapéuticos</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje</label>
+                                <textarea id="mensaje" name="mensaje" rows="4"
+                                    placeholder="Cuéntanos tu objetivo o duda..." required></textarea>
+                            </div>
+
+                            <!-- Configuración FormSubmit -->
+                            <input type="hidden" name="_subject" value="Nueva inscripción desde Gracida Workout">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_template" value="table">
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                                <span class="btn-text">Enviar inscripción</span>
+                                <span class="spinner" id="formSpinner" hidden aria-hidden="true"></span>
+                            </button>
+                        </form>
+
+                        <!-- Banner de confirmación -->
+                        <div class="form-banner" id="formBanner" role="status" aria-live="polite" hidden></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== REDES SOCIALES ==================== -->
+        <section id="redes" class="section redes-section" aria-labelledby="redesTitle">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Comunidad</span>
+                    <h2 id="redesTitle">Síguenos en Redes Sociales</h2>
+                    <p>Comparte tu progreso y mantente al tanto de nuestras clases y eventos.</p>
+                </div>
+
+                <div class="redes-grid">
+                    <a href="https://www.instagram.com/gracidaworkout?avpt=d2J2ZTZubzV4NmVs" target="_blank" rel="noopener noreferrer"
+                        class="red-social-card" aria-label="Instagram de Gracida workout">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                        <span>Instagram</span>
+                        <strong>@Gracida workout</strong>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/19BM4DuCwx/" target="_blank" rel="noopener noreferrer"
+                        class="red-social-card" aria-label="Facebook de Gracida workout">
+                        <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                        <span>Facebook</span>
+                        <strong>Gracida workout</strong>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== BOTÓN FLOTANTE WHATSAPP ==================== -->
+    <a href="https://wa.me/529512376268?text=Hola%20Gracida%20Workout%2C%20quiero%20agendar%20una%20clase%20muestra."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+        aria-label="Enviar mensaje por WhatsApp a Gracida Workout">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- ==================== MODAL DE DETALLES DE PROGRAMA ==================== -->
+    <div class="modal-overlay" id="programModal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar detalles del programa">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+
+            <div class="modal-media">
+                <img id="modalImage" src="" alt="">
+                <span class="modal-badge" id="modalBadge"></span>
+            </div>
+
+            <div class="modal-body">
+                <h2 id="modalTitle"></h2>
+
+                <div class="modal-meta" id="modalMeta"></div>
+
+                <p id="modalDesc" class="modal-desc"></p>
+
+                <h4 class="modal-subtitle">
+                    <i class="fas fa-user-check" aria-hidden="true"></i> Perfil ideal
+                </h4>
+                <p id="modalPerfil" class="modal-text"></p>
+
+                <h4 class="modal-subtitle">
+                    <i class="fas fa-star" aria-hidden="true"></i> Beneficios clave
+                </h4>
+                <ul id="modalBenefits" class="modal-benefits"></ul>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-primary" id="modalInscribir">
+                        Inscríbete a este programa
+                    </button>
+                    <button type="button" class="btn btn-outline" id="modalCloseBtn">
+                        Cerrar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="#inicio" class="brand footer-brand-link" aria-label="Gracida Workout inicio">
+                        <img src="./img/logo-gracida.png"
+                            alt="Logotipo Gracida Workout - Cross Fitness ESTD 2020"
+                            class="brand-logo logo-img"
+                            onerror="this.style.display='none';this.nextElementSibling.classList.add('is-visible');">
+                        <span class="brand-fallback" aria-hidden="true">GW</span>
+                        <span class="brand-text">GRACIDA <strong>WORKOUT</strong></span>
+                    </a>
+                    <p class="footer-lema">“No es suerte. Es trabajo.”</p>
+                    <p class="footer-desc">CrossFit &amp; Centro de Acondicionamiento Físico Especializado. ESTD. 2020.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#programas">Programas</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#horarios">Horarios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-pagos">
+                    <h4>Métodos de Pago</h4>
+                    <ul class="payment-list">
+                        <li><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Efectivo</li>
+                        <li><i class="fas fa-building-columns" aria-hidden="true"></i> Transferencia Bancaria</li>
+                        <li><i class="fas fa-credit-card" aria-hidden="true"></i> Terminal (Tarjetas)</li>
+                        <li><i class="fas fa-file-invoice" aria-hidden="true"></i> Facturación disponible</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2020 - 2026 Gracida Workout. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
